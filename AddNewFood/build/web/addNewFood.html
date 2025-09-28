@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!--
+addNewFood.html
+เพื่อรับข้อมูลอาหารจากผู้ใช้งาน
+-->
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <div>เพิ่มอาหาร</div>
+        <form action="AddNewFoodServlet" method="post">
+
+            ชื่อ: <input type="text" name="foodName"><br/>
+            
+            ประเภท: <select name="foodType"id="foodType">
+                <option value="ต้ม"> ต้ม</option>
+                <option value="ผัด">ผัด</option>
+                <option value="แกง"> แกง</option>
+                <option value="ทอด"> ทอด</option>
+                <option value="ยำ"> ยำ</option>
+          </select>
+            <br/>
+            
+            สารอาหาร:<br/> 
+            <input type="checkbox" id="nutrient" name="nutrient" value="โปรตีน">โปรตีน<br/> 
+            <input type="checkbox" id="nutrient" name="nutrient" value="ไขมัน">ไขมัน<br/> 
+            <input type="checkbox" id="nutrient" name="nutrient" value="คาร์โบไฮเดต">คาร์โบไฮเดต<br/> 
+            <input type="checkbox" id="nutrient" name="nutrient" value="วิตามิน">วิตามิน<br/> 
+            
+            รสเผ็ด:<br/>
+            <input type="radio" id="hotLevel" name="hotLevel" value="ไม่เผ็ด"> 
+            <label for="hotLevel">ไม่เผ็ด</label><br> 
+             <input type="radio" id="hotLevel2" name="hotLevel" value="เผ็ดน้อย"> 
+            <label for="hotLevel2">เผ็ดน้อย</label><br> 
+             <input type="radio" id="hotLevel3" name="hotLevel" value="เผ็ดมาก"> 
+            <label for="hotLevel3">เผ็ดมาก</label><br>
+            
+            ราคา:
+            <input type="text" name="foodPrice" ><br/>  
+            
+            <input type="submit" value="เพิ่มอาหาร"> 
+        </form>
+    </body>
+</html>
